@@ -19,31 +19,31 @@ jobs:
           set +e
 
           echo "=== DNS: apex ==="
-          getent ahosts portfoliokoto.online || true
+          getent ahosts porfoliokoto.online || true
 
           echo
           echo "=== DNS details ==="
           echo "NS:"
-          dig +short NS portfoliokoto.online || true
+          dig +short NS porfoliokoto.online || true
           echo "A:"
-          dig +short A portfoliokoto.online || true
+          dig +short A porfoliokoto.online || true
           echo "AAAA:"
-          dig +short AAAA portfoliokoto.online || true
+          dig +short AAAA porfoliokoto.online || true
           echo "CAA:"
-          dig +short CAA portfoliokoto.online || true
+          dig +short CAA porfoliokoto.online || true
 
           echo
           echo "=== DNS: www ==="
-          getent ahosts www.portfoliokoto.online || true
+          getent ahosts www.porfoliokoto.online || true
 
           echo
           echo "=== HTTP: apex ==="
-          curl -sSIL --max-time 20 --connect-timeout 10 http://portfoliokoto.online/ || true
+          curl -sSIL --max-time 20 --connect-timeout 10 http://porfoliokoto.online/ || true
 
           echo
           echo "=== HTTPS: apex ==="
-          curl -sSIL --max-time 20 --connect-timeout 10 https://portfoliokoto.online/ || true
+          curl -sSIL --max-time 20 --connect-timeout 10 https://porfoliokoto.online/ || true
 
           echo
           echo "=== HTTPS: www ==="
-          curl -sSIL --max-time 20 --connect-timeout 10 https://www.portfoliokoto.online/ || true
+          curl -sSIL --max-time 20 --connect-timeout 10 https://www.porfoliokoto.online/ || true
